@@ -3,20 +3,17 @@ import java.io.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        StringTokenizer st;
-        int n = Integer.parseInt(br.readLine());
-        int answer = 0;
-        boolean isDivided = false;
-        while(n>=0){
-            if(n % 5 == 0){
-                answer += n /5;
-                isDivided = true;
+        BufferedReader br =new BufferedReader(new InputStreamReader(System.in));
+        int N = Integer.parseInt(br.readLine());
+        int a = 0;
+        while(N >= 0){
+            if(N % 5 == 0){
+                a += N / 5;
                 break;
             }
-            n -= 3;
-            answer++;
+            N -= 3;
+            a++;
         }
-        System.out.println(isDivided?answer:-1);
+        System.out.println(N >= 0? a : -1);
     }
 }
