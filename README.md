@@ -1,4 +1,4 @@
-# 🚀 Algorithm 
+# Algorithm 
 
 이 리포지토리는 코딩 테스트 문제 풀이 기록을 관리하는 공간입니다.
 
@@ -7,7 +7,7 @@
 
 <br>
 
-## 💻 사용 언어
+## 사용 언어
 
 <p>
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white">
